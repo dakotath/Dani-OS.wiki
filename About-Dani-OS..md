@@ -1,0 +1,1 @@
+It was originally a meme at my school that I was going to make my own language. But I was not kidding. So I did! it's called Dani. (Yes its based off the youtuber Dani). Here is the URL to the sheet. [Dani-LANGUAGE-SHEET](https://dakotath.com/dani/sheet.png?down-sheet=Download+The+Sheet)
